@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الأطباء | عيادة الرفق</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container"><a class="brand" href="index.html">🐾 عيادة الرفق</a><button class="menu-toggle" id="menuToggle">☰</button><ul class="nav-links" id="navLinks"><li><a href="index.html">الرئيسية</a></li><li><a class="active" href="doctors.html">الأطباء</a></li><li><a href="services.html">الخدمات</a></li><li><a href="booking.html">الحجوزات</a></li><li><a href="about.html">من نحن</a></li><li><a href="contact.html">اتصل بنا</a></li></ul></nav></header>
+  <main class="container page">
+    <div class="page-heading"><p class="eyebrow">الفريق الطبي</p><h1>الأطباء المتوفرون</h1><p>اختر الطبيب حسب التخصص واليوم المتاح.</p></div>
+    <div class="filters"><input id="doctorSearch" type="search" placeholder="ابحث باسم الطبيب أو التخصص"><select id="specialtyFilter"><option value="all">كل التخصصات</option></select></div>
+    <section class="cards-grid" id="doctorsGrid"></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><p>© 2026 عيادة الرفق البيطرية</p><p>العناية تبدأ من موعد منظم</p></div></footer>
+  <script src="data.js"></script><script src="main.js"></script><script src="doctors.js"></script>
+</body>
+</html>

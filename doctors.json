@@ -1,0 +1,7 @@
+[
+  {"name":"د. سلمى بن عيسى","specialty":"طب وجراحة القطط","available":true},
+  {"name":"د. ياسين مراد","specialty":"جراحة الحيوانات الصغيرة","available":true},
+  {"name":"د. نسرين قادة","specialty":"الطيور والحيوانات الغريبة","available":false},
+  {"name":"د. أمين شارف","specialty":"الطوارئ والعناية المركزة","available":true},
+  {"name":"د. مريم زروقي","specialty":"الأمراض الجلدية","available":true}
+]

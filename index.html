@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>عيادة الرفق البيطرية | الرئيسية</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html"><span class="brand-icon">🐾</span> عيادة الرفق</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="index.html">الرئيسية</a></li>
+        <li><a href="doctors.html">الأطباء</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="booking.html">الحجوزات</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">رعاية رحيمة لحيوانك الأليف</p>
+          <h1>عيادة بيطرية متكاملة للحجوزات، الفحوصات، والطوارئ.</h1>
+          <p class="lead">احجز موعدك بسهولة، اختر الطبيب المناسب، وتابع الخدمات المتاحة لكلابك وقططك والطيور والحيوانات الصغيرة.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="booking.html">احجز موعدًا الآن</a>
+            <a class="btn secondary" href="doctors.html">شاهد الأطباء</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="status-dot"></div>
+          <h2>الطوارئ متاحة اليوم</h2>
+          <p>من 08:00 صباحًا إلى 10:00 مساءً</p>
+          <ul class="quick-list">
+            <li>فحص عام</li>
+            <li>تلقيح وتعقيم</li>
+            <li>تحاليل وأشعة</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-title">
+        <p class="eyebrow">لماذا نحن؟</p>
+        <h2>خدمات منظمة وتجربة حجز سريعة</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span>🩺</span>
+          <h3>أطباء متخصصون</h3>
+          <p>قائمة واضحة بالأطباء المتوفرين مع تخصصاتهم وأوقات عملهم.</p>
+        </article>
+        <article class="feature-card">
+          <span>📅</span>
+          <h3>نظام حجوزات</h3>
+          <p>احفظ الحجز في المتصفح واستعرض آخر المواعيد المسجلة.</p>
+        </article>
+        <article class="feature-card">
+          <span>🚑</span>
+          <h3>حالات طارئة</h3>
+          <p>خدمة استقبال للحالات العاجلة خلال ساعات العمل الممتدة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section split-section">
+      <div>
+        <p class="eyebrow">أطباء اليوم</p>
+        <h2>الأطباء المتوفرون</h2>
+        <p>يعرض الموقع الأطباء النشطين تلقائيًا من ملف البيانات.</p>
+      </div>
+      <div class="doctor-preview" id="homeDoctors"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 عيادة الرفق البيطرية</p>
+      <p>شارع الحيوانات الأليفة، الجزائر</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
